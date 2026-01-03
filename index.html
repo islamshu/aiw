@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIW – Advanced Innovation Works</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["ui-sans-serif","system-ui","Segoe UI","Tahoma","Arial"] },
+          boxShadow: { soft: "0 12px 40px rgba(0,0,0,.25)" }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans overflow-x-hidden">
+
+<header class="fixed top-0 w-full z-50 bg-slate-950/75 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-xl bg-white/10 border border-white/20 grid place-items-center font-black shadow-soft">AIW</div>
+      <div class="leading-tight">
+        <div class="font-extrabold">Advanced Innovation Works</div>
+        <div class="text-xs text-slate-300">Investment & Operations Group</div>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex gap-6 text-sm text-slate-200 items-center">
+      <a class="hover:text-white" href="index.html" data-i18n="menu.home">الرئيسية</a>
+      <a class="hover:text-white" href="about.html" data-i18n="menu.about">عن المجموعة</a>
+      <a class="hover:text-white" href="sectors.html" data-i18n="menu.sectors">القطاعات</a>
+      <a class="hover:text-white" href="model.html" data-i18n="menu.model">نماذج العمل</a>
+      <a class="hover:text-white" href="portfolio.html" data-i18n="menu.portfolio">المحفظة</a>
+      <a class="hover:text-white" href="governance.html" data-i18n="menu.governance">الحوكمة</a>
+      <button id="langToggle" class="px-3 py-1 rounded-lg border border-white/20 bg-white/10 text-xs font-bold">EN</button>
+      <a href="contact.html" class="px-4 py-2 bg-white text-slate-950 rounded-xl font-extrabold shadow-soft" data-i18n="menu.contact">تواصل</a>
+    </nav>
+
+    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/10 border border-white/10">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 bg-slate-950/95">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-2 text-sm">
+      <a class="py-2 text-slate-200 hover:text-white" href="index.html" data-i18n="menu.home">الرئيسية</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="about.html" data-i18n="menu.about">عن المجموعة</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="sectors.html" data-i18n="menu.sectors">القطاعات</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="model.html" data-i18n="menu.model">نماذج العمل</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="portfolio.html" data-i18n="menu.portfolio">المحفظة</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="governance.html" data-i18n="menu.governance">الحوكمة</a>
+      <a class="mt-2 px-4 py-3 rounded-xl bg-white text-slate-950 font-extrabold text-center" href="contact.html" data-i18n="menu.contact">تواصل</a>
+      <button id="langToggleMobile" class="px-4 py-3 rounded-xl bg-white/10 border border-white/20 font-bold text-center">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="pt-28">
+
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="assets/img/hero-1.png" class="absolute inset-0 w-full h-full object-cover opacity-35 transition-opacity duration-700" data-hero-slide>
+    <img src="assets/img/hero-2.png" class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-hero-slide>
+    <img src="assets/img/hero-3.png" class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-hero-slide>
+    <div class="absolute inset-0 bg-gradient-to-b from-slate-950/95 via-slate-950/70 to-slate-950"></div>
+    <div class="absolute -top-40 left-1/4 w-96 h-96 bg-blue-500/20 blur-3xl rounded-full floaty"></div>
+    <div class="absolute bottom-0 right-0 w-[520px] h-[520px] bg-emerald-500/18 blur-3xl rounded-full floaty" style="animation-delay:1.2s"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6 pt-14 pb-20">
+    <div class="grid lg:grid-cols-2 gap-14 items-center">
+      <div class="reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-slate-200">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span data-i18n="hero.badge">مجموعة استثمار وتشغيل متعددة الأنشطة</span>
+        </div>
+
+        <h1 class="mt-6 text-4xl sm:text-5xl xl:text-6xl font-black leading-[1.1] tracking-tight">
+          <span data-i18n="hero.h1a">نبني ونشغّل</span><br>
+          <span class="text-slate-300" data-i18n="hero.h1b">شركات استراتيجية</span>
+        </h1>
+
+        <p class="mt-6 text-slate-200 leading-relaxed max-w-xl" data-i18n="hero.sub"></p>
+
+        <div class="mt-9 flex flex-col sm:flex-row gap-3">
+          <a href="contact.html" class="px-6 py-3 rounded-2xl bg-white text-slate-950 font-extrabold shadow-soft hover:opacity-90 transition text-center" data-i18n="hero.cta1">ابدأ نقاشًا</a>
+          <a href="sectors.html" class="px-6 py-3 rounded-2xl bg-white/10 border border-white/15 text-white font-bold hover:bg-white/15 transition text-center" data-i18n="hero.cta2">استكشف قدراتنا</a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-300" data-i18n="kpi.s1">قطاعات تشغيل</div>
+            <div class="mt-1 text-2xl font-black" data-count="5">0</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-300" data-i18n="kpi.s2">كيانات/SPVs</div>
+            <div class="mt-1 text-2xl font-black" data-count="12">0</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-300" data-i18n="kpi.s3">نماذج شراكة</div>
+            <div class="mt-1 text-2xl font-black" data-count="4">0</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-300" data-i18n="kpi.s4">تركيز</div>
+            <div class="mt-2 font-extrabold">AI • Ops • Growth</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="rounded-3xl border border-white/10 bg-white/5 shadow-soft overflow-hidden card-hover">
+          <div class="p-7 sm:p-8">
+            <div class="flex items-center justify-between">
+              <div class="text-sm text-slate-200 font-bold">AIW Executive Overview</div>
+              <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">2026</div>
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-5">
+                <div class="font-extrabold">Operating Playbooks</div>
+                <p class="mt-2 text-sm text-slate-200">KPIs, SOPs, dashboards, and weekly execution cadence.</p>
+              </div>
+              <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-5">
+                <div class="font-extrabold">Governance Layer</div>
+                <p class="mt-2 text-sm text-slate-200">Risk, compliance, and transparent decision-making.</p>
+              </div>
+              <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-5">
+                <div class="font-extrabold">AI Enablement</div>
+                <p class="mt-2 text-sm text-slate-200">Automation, OCR/NLP pipelines, and analytics.</p>
+              </div>
+              <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-5">
+                <div class="font-extrabold">Scale Systems</div>
+                <p class="mt-2 text-sm text-slate-200">SPVs + partnerships + repeatable market expansion.</p>
+              </div>
+            </div>
+          </div>
+          <div class="h-1.5 shimmer"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="reveal flex items-end justify-between gap-6 flex-wrap">
+    <div>
+      <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.about.title">من نحن</h2>
+      <p class="mt-3 text-slate-200 max-w-3xl leading-relaxed" data-i18n="section.about.desc"></p>
+    </div>
+    <a href="about.html" class="px-4 py-2 rounded-xl bg-white/10 border border-white/15 font-bold hover:bg-white/15 transition">Read more</a>
+  </div>
+
+  <div class="mt-10 grid md:grid-cols-3 gap-4">
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6">
+      <div class="text-xs text-slate-300">Execution</div>
+      <div class="mt-2 text-xl font-extrabold">Hands-on Operating</div>
+      <p class="mt-2 text-sm text-slate-200">Teams, systems, and delivery discipline that turns plans into outcomes.</p>
+    </div>
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6">
+      <div class="text-xs text-slate-300">Structure</div>
+      <div class="mt-2 text-xl font-extrabold">SPVs & Governance</div>
+      <p class="mt-2 text-sm text-slate-200">Clear financial and legal structures with measured accountability.</p>
+    </div>
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6">
+      <div class="text-xs text-slate-300">Technology</div>
+      <div class="mt-2 text-xl font-extrabold">AI Enablement</div>
+      <p class="mt-2 text-sm text-slate-200">Automation and decision support to raise efficiency and reduce risk.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white/5 border-y border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+    <div class="reveal grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.vision.title">الرؤية</h2>
+        <p class="mt-4 text-slate-200 leading-relaxed" data-i18n="section.vision.desc"></p>
+        <div class="mt-8 grid grid-cols-3 gap-3">
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4 text-center">
+            <div class="text-xs text-slate-300">Efficiency</div><div class="mt-1 text-2xl font-black">+38%</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4 text-center">
+            <div class="text-xs text-slate-300">Time-to-Market</div><div class="mt-1 text-2xl font-black">-42%</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4 text-center">
+            <div class="text-xs text-slate-300">Automation</div><div class="mt-1 text-2xl font-black">65%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative">
+        <img src="assets/img/sector-tech.png" class="rounded-3xl border border-white/10 shadow-soft">
+        <img src="assets/img/sector-logistics.png" class="hidden lg:block absolute -bottom-10 -left-10 w-64 rounded-2xl border border-white/10 shadow-soft floaty">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="reveal">
+    <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.mission.title">الرسالة</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><span class="font-extrabold" data-i18n="section.mission.b1"></span></div>
+      <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><span class="font-extrabold" data-i18n="section.mission.b2"></span></div>
+      <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><span class="font-extrabold" data-i18n="section.mission.b3"></span></div>
+      <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><span class="font-extrabold" data-i18n="section.mission.b4"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white/5 border-y border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+    <div class="reveal flex items-end justify-between gap-6 flex-wrap">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.sectors.title">القطاعات التي نعمل فيها</h2>
+        <p class="mt-3 text-slate-200 max-w-3xl leading-relaxed">
+          قطاعات مشابهة لفلسفة المجموعة: خدمات أعمال، لوجستيات، غذاء، تقنية/AI، وبناء مشاريع.
+        </p>
+      </div>
+      <a href="sectors.html" class="px-4 py-2 rounded-xl bg-white text-slate-950 font-extrabold shadow-soft hover:opacity-90 transition">View sectors</a>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <div class="reveal card-hover rounded-3xl overflow-hidden border border-white/10 bg-slate-950/40">
+        <img src="assets/img/sector-tech.png" class="h-44 w-full object-cover opacity-80">
+        <div class="p-6"><div class="font-extrabold text-lg">Business Services</div><p class="mt-2 text-sm text-slate-200">CX, infra, cybersecurity, and RPA.</p></div>
+      </div>
+      <div class="reveal card-hover rounded-3xl overflow-hidden border border-white/10 bg-slate-950/40">
+        <img src="assets/img/sector-logistics.png" class="h-44 w-full object-cover opacity-80">
+        <div class="p-6"><div class="font-extrabold text-lg">Supply Chain</div><p class="mt-2 text-sm text-slate-200">Warehousing, fulfillment, last-mile.</p></div>
+      </div>
+      <div class="reveal card-hover rounded-3xl overflow-hidden border border-white/10 bg-slate-950/40">
+        <img src="assets/img/sector-fnb.png" class="h-44 w-full object-cover opacity-80">
+        <div class="p-6"><div class="font-extrabold text-lg">F&B Operations</div><p class="mt-2 text-sm text-slate-200">Cloud kitchens, brands, franchises.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="reveal flex items-end justify-between gap-6 flex-wrap">
+    <div>
+      <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.model.title">نماذج العمل</h2>
+      <p class="mt-3 text-slate-200 max-w-3xl leading-relaxed">أربعة مسارات تشغيل واضحة لبدء المشاريع وتوسيعها.</p>
+    </div>
+    <a href="model.html" class="px-4 py-2 rounded-xl bg-white/10 border border-white/15 font-bold hover:bg-white/15 transition">Details</a>
+  </div>
+
+  <div class="mt-10 grid lg:grid-cols-4 gap-4">
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><div class="text-xs text-slate-300">01</div><div class="mt-2 font-extrabold">Invest & Operate</div><p class="mt-2 text-sm text-slate-200">Capital + execution + governance.</p></div>
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><div class="text-xs text-slate-300">02</div><div class="mt-2 font-extrabold">Partnership Model</div><p class="mt-2 text-sm text-slate-200">Aligned incentives, shared ownership.</p></div>
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><div class="text-xs text-slate-300">03</div><div class="mt-2 font-extrabold">Franchise Build</div><p class="mt-2 text-sm text-slate-200">Repeatable brands built to scale.</p></div>
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-6"><div class="text-xs text-slate-300">04</div><div class="mt-2 font-extrabold">Managed Services</div><p class="mt-2 text-sm text-slate-200">Operate for others with KPIs.</p></div>
+  </div>
+</section>
+
+<section class="bg-white/5 border-y border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+    <div class="reveal flex items-end justify-between gap-6 flex-wrap">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.portfolio.title">محفظة الأعمال</h2>
+        <p class="mt-3 text-slate-200 max-w-3xl leading-relaxed">أمثلة لعلامات وكيانات ضمن المحفظة.</p>
+      </div>
+      <a href="portfolio.html" class="px-4 py-2 rounded-xl bg-white text-slate-950 font-extrabold shadow-soft hover:opacity-90 transition">Explore</a>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+      
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">NxtCalls</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">AIW Supply</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">AIW Kitchens</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">AIW Tech</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">AIW Ventures</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+
+<div class="reveal card-hover rounded-3xl border border-white/10 bg-slate-950/40 p-6">
+  <div class="flex items-center justify-between">
+    <div class="font-extrabold">AIW Ops Lab</div>
+    <div class="text-xs text-slate-300 px-2 py-1 rounded-lg border border-white/10 bg-white/5">Brand</div>
+  </div>
+  <p class="mt-3 text-sm text-slate-200">Operating unit with clear KPIs, delivery standards, and scalable systems.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="reveal rounded-[28px] border border-white/10 bg-gradient-to-b from-white/10 to-white/5 shadow-soft overflow-hidden">
+    <div class="p-10">
+      <h2 class="text-3xl sm:text-4xl font-black" data-i18n="section.investors.title">رسالة للمستثمرين</h2>
+      <p class="mt-4 text-slate-200 max-w-3xl leading-relaxed" data-i18n="section.investors.desc"></p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="contact.html" class="px-6 py-3 rounded-2xl bg-white text-slate-950 font-extrabold shadow-soft hover:opacity-90 transition text-center">Request Meeting</a>
+        <a href="governance.html" class="px-6 py-3 rounded-2xl bg-white/10 border border-white/15 font-bold hover:bg-white/15 transition text-center">Governance Framework</a>
+      </div>
+    </div>
+    <div class="h-1.5 shimmer"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-white/10 py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-xl bg-white/10 border border-white/20 grid place-items-center font-black">AIW</div>
+      <div>
+        <div class="font-extrabold">Advanced Innovation Works</div>
+        <div class="text-xs text-slate-300">Invest & Operate • Governance • AI</div>
+      </div>
+    </div>
+    <div class="text-xs text-slate-400">© <span id="year"></span> AIW. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

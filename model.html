@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIW | Business Model</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["ui-sans-serif","system-ui","Segoe UI","Tahoma","Arial"] },
+          boxShadow: { soft: "0 12px 40px rgba(0,0,0,.25)" }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans overflow-x-hidden">
+
+<header class="fixed top-0 w-full z-50 bg-slate-950/75 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-xl bg-white/10 border border-white/20 grid place-items-center font-black shadow-soft">AIW</div>
+      <div class="leading-tight">
+        <div class="font-extrabold">Advanced Innovation Works</div>
+        <div class="text-xs text-slate-300">Investment & Operations Group</div>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex gap-6 text-sm text-slate-200 items-center">
+      <a class="hover:text-white" href="index.html" data-i18n="menu.home">الرئيسية</a>
+      <a class="hover:text-white" href="about.html" data-i18n="menu.about">عن المجموعة</a>
+      <a class="hover:text-white" href="sectors.html" data-i18n="menu.sectors">القطاعات</a>
+      <a class="hover:text-white" href="model.html" data-i18n="menu.model">نماذج العمل</a>
+      <a class="hover:text-white" href="portfolio.html" data-i18n="menu.portfolio">المحفظة</a>
+      <a class="hover:text-white" href="governance.html" data-i18n="menu.governance">الحوكمة</a>
+      <button id="langToggle" class="px-3 py-1 rounded-lg border border-white/20 bg-white/10 text-xs font-bold">EN</button>
+      <a href="contact.html" class="px-4 py-2 bg-white text-slate-950 rounded-xl font-extrabold shadow-soft" data-i18n="menu.contact">تواصل</a>
+    </nav>
+
+    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/10 border border-white/10">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 bg-slate-950/95">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-2 text-sm">
+      <a class="py-2 text-slate-200 hover:text-white" href="index.html" data-i18n="menu.home">الرئيسية</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="about.html" data-i18n="menu.about">عن المجموعة</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="sectors.html" data-i18n="menu.sectors">القطاعات</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="model.html" data-i18n="menu.model">نماذج العمل</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="portfolio.html" data-i18n="menu.portfolio">المحفظة</a>
+      <a class="py-2 text-slate-200 hover:text-white" href="governance.html" data-i18n="menu.governance">الحوكمة</a>
+      <a class="mt-2 px-4 py-3 rounded-xl bg-white text-slate-950 font-extrabold text-center" href="contact.html" data-i18n="menu.contact">تواصل</a>
+      <button id="langToggleMobile" class="px-4 py-3 rounded-xl bg-white/10 border border-white/20 font-bold text-center">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="pt-28">
+
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="reveal">
+    <h1 class="text-4xl sm:text-5xl font-black" data-i18n="section.model.title">نماذج العمل</h1>
+    <p class="mt-4 text-slate-200 max-w-3xl leading-relaxed">
+      أربعة نماذج تشغيل قابلة للتطبيق حسب نوع القطاع ومرحلة المشروع.
+    </p>
+  </div>
+
+  <div class="mt-10 grid lg:grid-cols-4 gap-6">
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-7">
+      <div class="text-xs text-slate-300">Model 01</div>
+      <div class="mt-2 font-extrabold text-lg">Invest & Operate</div>
+      <p class="mt-2 text-sm text-slate-200">AIW invests and directly participates in operations, KPIs, and governance.</p>
+    </div>
+
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-7">
+      <div class="text-xs text-slate-300">Model 02</div>
+      <div class="mt-2 font-extrabold text-lg">Partnership (30/70)</div>
+      <p class="mt-2 text-sm text-slate-200">Aligned incentives with shared ownership and clear decision rights.</p>
+    </div>
+
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-7">
+      <div class="text-xs text-slate-300">Model 03</div>
+      <div class="mt-2 font-extrabold text-lg">Franchise Build & Scale</div>
+      <p class="mt-2 text-sm text-slate-200">Build a franchise-ready brand with SOPs, training, and unit economics.</p>
+    </div>
+
+    <div class="reveal card-hover rounded-3xl border border-white/10 bg-white/5 p-7">
+      <div class="text-xs text-slate-300">Model 04</div>
+      <div class="mt-2 font-extrabold text-lg">Managed Services</div>
+      <p class="mt-2 text-sm text-slate-200">Operate for third parties with dashboards, KPIs, and governance.</p>
+    </div>
+  </div>
+
+  <div class="mt-10 reveal rounded-3xl border border-white/10 bg-slate-950/40 p-8">
+    <div class="flex items-center justify-between gap-6 flex-wrap">
+      <div>
+        <div class="font-extrabold text-xl">Operating Blueprint</div>
+        <p class="mt-2 text-sm text-slate-200">A repeatable execution system across entities.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div class="rounded-xl bg-white/5 border border-white/10 p-4 text-center"><div class="text-xs text-slate-300">KPIs</div><div class="font-black">Weekly</div></div>
+        <div class="rounded-xl bg-white/5 border border-white/10 p-4 text-center"><div class="text-xs text-slate-300">Governance</div><div class="font-black">Monthly</div></div>
+        <div class="rounded-xl bg-white/5 border border-white/10 p-4 text-center"><div class="text-xs text-slate-300">Strategy</div><div class="font-black">Quarterly</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-white/10 py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-xl bg-white/10 border border-white/20 grid place-items-center font-black">AIW</div>
+      <div>
+        <div class="font-extrabold">Advanced Innovation Works</div>
+        <div class="text-xs text-slate-300">Invest & Operate • Governance • AI</div>
+      </div>
+    </div>
+    <div class="text-xs text-slate-400">© <span id="year"></span> AIW. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
